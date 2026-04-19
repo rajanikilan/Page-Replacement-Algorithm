@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Replacement Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Page Replacement Simulator</h1>
+        <p>Visualize and compare page replacement algorithms</p>
+    </header>
+    <section id="input-section">
+        <input type="text" id="pages-input" placeholder="Page Reference String (e.g., 7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1)">
+        <input type="number" id="frames-input" placeholder="Number of Frames" min="1">
+        <button id="example-btn" title="Load example data">📝 Load Example</button>
+        <button id="random-btn" title="Generate random data">🎲 Random</button>
+        <button id="run-all-btn" title="Run all algorithms">▶️ Run All</button>
+        <button id="fifo-btn" title="Run FIFO algorithm">▶️ Run FIFO</button>
+        <button id="lru-btn" title="Run LRU algorithm">▶️ Run LRU</button>
+        <button id="optimal-btn" title="Run Optimal algorithm">▶️ Run Optimal</button>
+        <button id="reset-btn" title="Reset all inputs and results">🔄 Reset</button>
+        <div id="error-message"></div>
+    </section>
+    <section id="results">
+        <div class="card" id="fifo-card">
+            <h2>🔄 FIFO</h2>
+            <div id="fifo-result"></div>
+        </div>
+        <div class="card" id="lru-card">
+            <h2>🕒 LRU</h2>
+            <div id="lru-result"></div>
+        </div>
+        <div class="card" id="optimal-card">
+            <h2>⭐ Optimal</h2>
+            <div id="optimal-result"></div>
+        </div>
+    </section>
+    <section id="summary" style="display: none;">
+        <div class="card summary-card">
+            <h2>📊 Algorithm Comparison</h2>
+            <div id="summary-content"></div>
+            <div id="chart-container"></div>
+        </div>
+    </section>
+    <footer>
+        <p>Page Replacement Simulator - Compare FIFO, LRU, and Optimal algorithms. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
